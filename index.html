@@ -1254,7 +1254,7 @@ function telaFeed(){
   return `<div class="head"><span class="eyebrow">Sua opinião ajuda a melhorar</span><h1>Feedback</h1>
       <p class="sub">Encontrou alguma informação errada, sentiu falta de algo ou tem uma sugestão? Conte pra gente.</p></div>
     ${FORM_URL ? `<div class="card" style="padding:0;overflow:hidden"><iframe class="form" src="${FORM_URL}" title="Formulário de feedback">Carregando…</iframe></div>
-      <p class="sub" style="font-size:.85rem">Se o formulário não carregar, <a href="${FORM_URL.replace("?embedded=true","")}" target="_blank" rel="noopener" style="color:var(--brand);font-weight:700">acesse por este link</a> ou entre em contato com <a href="mailto:debora.paixao@vitru.edu.br" style="color:var(--brand);font-weight:700">debora.paixao@vitru.edu.br</a>.</p>`
+      <p class="sub" style="font-size:.85rem">Se o formulário não carregar, <a href="${FORM_URL.replace("?embedded=true","")}" target="_blank" rel="noopener" style="color:var(--brand);font-weight:700">acesse por este link</a> ou entre em contato com <a href="mailto:debora.paixao@vitru.com.br" style="color:var(--brand);font-weight:700">debora.paixao@vitru.com.br</a>.</p>`
       : `<div class="card form-vazio">${svg("feed")}<b>O formulário de feedback vai aparecer aqui</b><p class="sub">Ele abre dentro do próprio Playbook, sem sair da página.</p></div>`}`;
 }
 /* ---------- render e eventos ---------- */
