@@ -4,13 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Playbook UniCesumar V1</title>
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "znw62d19q6");
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
@@ -1261,7 +1254,7 @@ function telaFeed(){
   return `<div class="head"><span class="eyebrow">Sua opinião ajuda a melhorar</span><h1>Feedback</h1>
       <p class="sub">Encontrou alguma informação errada, sentiu falta de algo ou tem uma sugestão? Conte pra gente.</p></div>
     ${FORM_URL ? `<div class="card" style="padding:0;overflow:hidden"><iframe class="form" src="${FORM_URL}" title="Formulário de feedback">Carregando…</iframe></div>
-      <p class="sub" style="font-size:.85rem">Se o formulário não carregar, <a href="${FORM_URL.replace("?embedded=true","")}" target="_blank" rel="noopener" style="color:var(--brand);font-weight:700">abra em outra aba</a>.</p>`
+      <p class="sub" style="font-size:.85rem">Se o formulário não carregar, <a href="${FORM_URL.replace("?embedded=true","")}" target="_blank" rel="noopener" style="color:var(--brand);font-weight:700">acesse por este link</a> ou entre em contato com <a href="mailto:debora.paixao@vitru.edu.br" style="color:var(--brand);font-weight:700">debora.paixao@vitru.edu.br</a>.</p>`
       : `<div class="card form-vazio">${svg("feed")}<b>O formulário de feedback vai aparecer aqui</b><p class="sub">Ele abre dentro do próprio Playbook, sem sair da página.</p></div>`}`;
 }
 /* ---------- render e eventos ---------- */
